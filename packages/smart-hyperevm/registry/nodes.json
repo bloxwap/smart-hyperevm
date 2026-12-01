@@ -1,7 +1,7 @@
 {
   "version": 1,
   "chainId": 999,
-  "updatedAt": "2026-10-31T16:46:51.848Z",
+  "updatedAt": "2026-12-01T07:01:26.712Z",
   "policy": {
     "windowMs": 2419200000,
     "minObservations": 3,
@@ -12,6 +12,92 @@
     "maxNewNodeShare": 0.25
   },
   "endpoints": [
+    {
+      "url": "https://rpc.nodeflare.app/hl/public",
+      "kind": "http",
+      "tracking": "none",
+      "sources": [
+        {
+          "name": "chainlist-extra",
+          "url": "https://raw.githubusercontent.com/DefiLlama/chainlist/main/constants/extraRpcs.js"
+        },
+        {
+          "name": "chainindex",
+          "url": "https://www.chainindex.dev/chains/hyperevm"
+        }
+      ],
+      "submission": "upstream",
+      "addedAt": "2026-10-30T22:24:03.908Z",
+      "eligible": true,
+      "weight": 0.15,
+      "rank": 1,
+      "stats": {
+        "observations": 1,
+        "successes": 1,
+        "uptime": 1,
+        "latencyMs": 326.9,
+        "tailMs": 326.9,
+        "medianLag": 1,
+        "established": false,
+        "precompileOk": true
+      }
+    },
+    {
+      "url": "https://rpc.purroofgroup.com/",
+      "kind": "http",
+      "tracking": "unknown",
+      "sources": [
+        {
+          "name": "openchainbench",
+          "url": "https://openchainbench.com/benchmarks/hyperliquid-rpc"
+        }
+      ],
+      "submission": "upstream",
+      "addedAt": "2026-10-30T22:24:03.908Z",
+      "eligible": true,
+      "weight": 0.15,
+      "rank": 2,
+      "stats": {
+        "observations": 1,
+        "successes": 1,
+        "uptime": 1,
+        "latencyMs": 446.2,
+        "tailMs": 446.2,
+        "medianLag": 0,
+        "established": false,
+        "precompileOk": true
+      }
+    },
+    {
+      "url": "https://hyperliquid.rpc.blxrbdn.com/",
+      "kind": "http",
+      "tracking": "unknown",
+      "sources": [
+        {
+          "name": "chainlist",
+          "url": "https://raw.githubusercontent.com/DefiLlama/chainlist/main/constants/additionalChainRegistry/chainid-999.js"
+        },
+        {
+          "name": "chainindex",
+          "url": "https://www.chainindex.dev/chains/hyperevm"
+        }
+      ],
+      "submission": "upstream",
+      "addedAt": "2026-10-30T22:24:03.908Z",
+      "eligible": true,
+      "weight": 0.15,
+      "rank": 3,
+      "stats": {
+        "observations": 1,
+        "successes": 1,
+        "uptime": 1,
+        "latencyMs": 774.5,
+        "tailMs": 774.5,
+        "medianLag": 0,
+        "established": false,
+        "precompileOk": true
+      }
+    },
     {
       "url": "https://rpc.hypurrscan.io/",
       "kind": "http",
@@ -34,112 +120,14 @@
       "addedAt": "2026-10-30T22:24:03.908Z",
       "eligible": true,
       "weight": 0.15,
-      "rank": 1,
-      "stats": {
-        "observations": 2,
-        "successes": 2,
-        "uptime": 1,
-        "latencyMs": 505.4,
-        "tailMs": 586.9,
-        "medianLag": 0.5,
-        "established": false,
-        "precompileOk": true
-      }
-    },
-    {
-      "url": "https://rpc.hyperliquid.xyz/evm",
-      "kind": "http",
-      "tracking": "unknown",
-      "sources": [
-        {
-          "name": "chainlist",
-          "url": "https://raw.githubusercontent.com/DefiLlama/chainlist/main/constants/additionalChainRegistry/chainid-999.js"
-        },
-        {
-          "name": "chainindex",
-          "url": "https://www.chainindex.dev/chains/hyperevm"
-        },
-        {
-          "name": "openchainbench",
-          "url": "https://openchainbench.com/benchmarks/hyperliquid-rpc"
-        },
-        {
-          "name": "hyperliquid-docs",
-          "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/hyperevm"
-        }
-      ],
-      "submission": "upstream",
-      "addedAt": "2026-10-30T22:24:03.908Z",
-      "eligible": true,
-      "weight": 0.15,
-      "rank": 2,
-      "stats": {
-        "observations": 2,
-        "successes": 1,
-        "uptime": 0.5,
-        "latencyMs": 181,
-        "tailMs": 238.4,
-        "medianLag": 0.5,
-        "established": false,
-        "precompileOk": true
-      }
-    },
-    {
-      "url": "https://hyperliquid.drpc.org/",
-      "kind": "http",
-      "tracking": "unknown",
-      "sources": [
-        {
-          "name": "chainlist",
-          "url": "https://raw.githubusercontent.com/DefiLlama/chainlist/main/constants/additionalChainRegistry/chainid-999.js"
-        },
-        {
-          "name": "chainindex",
-          "url": "https://www.chainindex.dev/chains/hyperevm"
-        },
-        {
-          "name": "openchainbench",
-          "url": "https://openchainbench.com/benchmarks/hyperliquid-rpc"
-        }
-      ],
-      "submission": "upstream",
-      "addedAt": "2026-10-30T22:24:03.908Z",
-      "eligible": true,
-      "weight": 0.15,
-      "rank": 3,
-      "stats": {
-        "observations": 2,
-        "successes": 1,
-        "uptime": 0.5,
-        "latencyMs": 260.4,
-        "tailMs": 267.3,
-        "medianLag": 0.5,
-        "established": false,
-        "precompileOk": true
-      }
-    },
-    {
-      "url": "https://rpc.purroofgroup.com/",
-      "kind": "http",
-      "tracking": "unknown",
-      "sources": [
-        {
-          "name": "openchainbench",
-          "url": "https://openchainbench.com/benchmarks/hyperliquid-rpc"
-        }
-      ],
-      "submission": "upstream",
-      "addedAt": "2026-10-30T22:24:03.908Z",
-      "eligible": true,
-      "weight": 0.15,
       "rank": 4,
       "stats": {
-        "observations": 2,
-        "successes": 2,
+        "observations": 1,
+        "successes": 1,
         "uptime": 1,
-        "latencyMs": 152.8,
-        "tailMs": 192.6,
-        "medianLag": 35.5,
+        "latencyMs": 1599.3,
+        "tailMs": 1599.3,
+        "medianLag": 2,
         "established": false,
         "precompileOk": true
       }
@@ -168,12 +156,12 @@
       "weight": 0.15,
       "rank": 5,
       "stats": {
-        "observations": 2,
-        "successes": 2,
+        "observations": 1,
+        "successes": 1,
         "uptime": 1,
-        "latencyMs": 1156.9,
-        "tailMs": 1701.4,
-        "medianLag": 10,
+        "latencyMs": 1861.3,
+        "tailMs": 1861.3,
+        "medianLag": 5,
         "established": false,
         "precompileOk": true
       }
@@ -198,11 +186,11 @@
       "weight": 0,
       "rank": null,
       "stats": {
-        "observations": 2,
-        "successes": 1,
-        "uptime": 0.5,
-        "latencyMs": 125.1,
-        "tailMs": 161.5,
+        "observations": 1,
+        "successes": 0,
+        "uptime": 0,
+        "latencyMs": 393.3,
+        "tailMs": 393.3,
         "medianLag": 1,
         "established": false,
         "precompileOk": false
@@ -228,7 +216,7 @@
       "weight": 0,
       "rank": null,
       "stats": {
-        "observations": 2,
+        "observations": 1,
         "successes": 0,
         "uptime": 0,
         "latencyMs": null,
@@ -239,7 +227,7 @@
       }
     },
     {
-      "url": "https://hyperliquid.rpc.blxrbdn.com/",
+      "url": "https://hyperliquid.drpc.org/",
       "kind": "http",
       "tracking": "unknown",
       "sources": [
@@ -250,6 +238,10 @@
         {
           "name": "chainindex",
           "url": "https://www.chainindex.dev/chains/hyperevm"
+        },
+        {
+          "name": "openchainbench",
+          "url": "https://openchainbench.com/benchmarks/hyperliquid-rpc"
         }
       ],
       "submission": "upstream",
@@ -258,14 +250,14 @@
       "weight": 0,
       "rank": null,
       "stats": {
-        "observations": 2,
+        "observations": 1,
         "successes": 0,
         "uptime": 0,
-        "latencyMs": null,
-        "tailMs": null,
-        "medianLag": null,
+        "latencyMs": 395.5,
+        "tailMs": 395.5,
+        "medianLag": 1,
         "established": false,
-        "precompileOk": null
+        "precompileOk": true
       }
     },
     {
@@ -284,7 +276,7 @@
       "weight": 0,
       "rank": null,
       "stats": {
-        "observations": 2,
+        "observations": 1,
         "successes": 0,
         "uptime": 0,
         "latencyMs": null,
@@ -314,28 +306,36 @@
       "weight": 0,
       "rank": null,
       "stats": {
-        "observations": 2,
-        "successes": 1,
-        "uptime": 0.5,
-        "latencyMs": 1496.3,
-        "tailMs": 1496.3,
-        "medianLag": 0.5,
+        "observations": 1,
+        "successes": 0,
+        "uptime": 0,
+        "latencyMs": null,
+        "tailMs": null,
+        "medianLag": null,
         "established": false,
-        "precompileOk": false
+        "precompileOk": null
       }
     },
     {
-      "url": "https://rpc.nodeflare.app/hl/public",
+      "url": "https://rpc.hyperliquid.xyz/evm",
       "kind": "http",
-      "tracking": "none",
+      "tracking": "unknown",
       "sources": [
         {
-          "name": "chainlist-extra",
-          "url": "https://raw.githubusercontent.com/DefiLlama/chainlist/main/constants/extraRpcs.js"
+          "name": "chainlist",
+          "url": "https://raw.githubusercontent.com/DefiLlama/chainlist/main/constants/additionalChainRegistry/chainid-999.js"
         },
         {
           "name": "chainindex",
           "url": "https://www.chainindex.dev/chains/hyperevm"
+        },
+        {
+          "name": "openchainbench",
+          "url": "https://openchainbench.com/benchmarks/hyperliquid-rpc"
+        },
+        {
+          "name": "hyperliquid-docs",
+          "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/hyperevm"
         }
       ],
       "submission": "upstream",
@@ -344,14 +344,14 @@
       "weight": 0,
       "rank": null,
       "stats": {
-        "observations": 2,
+        "observations": 1,
         "successes": 0,
         "uptime": 0,
-        "latencyMs": null,
-        "tailMs": null,
-        "medianLag": null,
+        "latencyMs": 242.9,
+        "tailMs": 242.9,
+        "medianLag": 0,
         "established": false,
-        "precompileOk": null
+        "precompileOk": true
       }
     },
     {
