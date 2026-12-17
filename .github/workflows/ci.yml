@@ -22,19 +22,35 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
+          clean: false
+      - name: Selective clean (preserve node_modules)
+        run: git clean -ffdx -e node_modules -e '**/node_modules'
 
       - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
         with:
           bun-version: 1.4.4
+          no-cache: true
 
       - name: Install dependencies
         run: bun install --frozen-lockfile
 
-      - name: Format, lint, typecheck
-        run: bun run check
+      - name: Format and lint in parallel
+        run: |
+          set -euo pipefail
+          bun run check:format & p1=$!
+          bun run check:lint & p2=$!
+          rc=0
+          wait "$p1" || rc=1
+          wait "$p2" || rc=1
+          exit "$rc"
 
-      - name: Test
-        run: bun run test
-
-      - name: Build
-        run: bun run build
+      - name: Typecheck docs, typecheck SDK, test, and build in parallel
+        run: |
+          set -euo pipefail
+          bun run check:docs & p1=$!
+          bun run check:sdk & p2=$!
+          bun run test & p3=$!
+          bun run build & p4=$!
+          rc=0
+          for pid in "$p1" "$p2" "$p3" "$p4"; do wait "$pid" || rc=1; done
+          exit "$rc"
